@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   LayoutDashboard, 
@@ -16,17 +16,13 @@ import {
   Calendar,
   Download,
   Plus,
-  MoreVertical,
   Edit2,
   Trash2,
   Eye,
   CheckCircle2,
-  XCircle,
   Clock,
-  ArrowRight,
   ArrowLeft
 } from 'lucide-react';
-import { useEffect } from 'react';
 
 // --- FALLBACK MOCK DATA (if backend is down) ---
 const dashboardStats = [

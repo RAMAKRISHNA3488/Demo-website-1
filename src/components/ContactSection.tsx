@@ -193,9 +193,9 @@ export default function ContactSection() {
                 background: 'rgba(16,185,129,0.2)', backdropFilter: 'blur(10px)', 
                 padding: '6px 14px', borderRadius: 30, border: '1px solid rgba(16,185,129,0.4)' 
               }}>
-                <div className="w-full max-w-[8px] aspect-square" style={{ borderRadius: '50%', background: '#10B981', 
+                <div className="w-full max-w-[8px] aspect-square pulse-slow" style={{ borderRadius: '50%', background: '#10B981', 
                   boxShadow: '0 0 12px rgba(16,185,129,0.8)' 
-                }} className="pulse-slow" />
+                }} />
                 <span style={{ color: 'white', fontSize: 11, fontWeight: 800, letterSpacing: '0.8px' }}>ONLINE</span>
               </div>
 
